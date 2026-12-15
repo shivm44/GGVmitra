@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "rt_bsc",
+    "name": "B.Sc. (Hons) Rural Technology",
+    "degree": "Undergraduate",
+    "duration": "3/4 years",
+    "intake": "75 seats",
+    "eligibility": "10+2 with Science/Agriculture with min 50%",
+    "admission_procedure": "CUET UG via SAMARTH"
+  },
+  {
+    "programme_id": "rt_msc",
+    "name": "M.Sc. Rural Technology",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "40 seats",
+    "eligibility": "B.Sc. in Science/Agriculture/Rural Tech with 50%",
+    "admission_procedure": "CUET PG"
+  },
+  {
+    "programme_id": "rt_phd",
+    "name": "Ph.D. in Rural Technology",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Sc. in Rural Technology/Allied with 55%",
+    "admission_procedure": "VRET / NET"
+  }
+]

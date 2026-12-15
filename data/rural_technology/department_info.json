@@ -1,0 +1,24 @@
+{
+  "department_id": "rural_technology",
+  "name": "Department of Rural Technology and Social Development",
+  "aliases": [
+    "Rural Technology",
+    "Rural Tech",
+    "Social Development"
+  ],
+  "school": "School of Studies of Interdisciplinary Education and Research",
+  "dean": "Prof. B.N. Tiwary",
+  "head_of_department": "Prof. Pushpraj Singh",
+  "established": "2001",
+  "description": "Dedicated to indigenous technology, mushroom cultivation, lac culture, organic farming, GIS in rural planning, and sustainable tribal livelihoods.",
+  "website": "https://www.ggu.ac.in/department/rural-technology",
+  "email": "ruraltech@ggu.ac.in",
+  "phone": "07752-260407",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/rural-technology",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

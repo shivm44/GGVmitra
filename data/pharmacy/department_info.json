@@ -1,0 +1,25 @@
+{
+  "department_id": "pharmacy",
+  "name": "Department of Pharmacy",
+  "aliases": [
+    "Pharmacy",
+    "Institute of Pharmaceutical Sciences",
+    "B.Pharm",
+    "M.Pharm"
+  ],
+  "school": "School of Studies of Natural Resources",
+  "dean": "Prof. V.D. Rangari",
+  "head_of_department": "Prof. Sanmati K. Jain",
+  "established": "1997",
+  "description": "PCI and AICTE approved Institute of Pharmaceutical Sciences offering B.Pharm, D.Pharm, M.Pharm (Pharmaceutics, Pharmacology, Pharmacognosy, Pharmaceutical Chemistry), and Ph.D.",
+  "website": "https://www.ggu.ac.in/department/pharmacy",
+  "email": "pharmacy@ggu.ac.in",
+  "phone": "07752-260027",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/pharmacy",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

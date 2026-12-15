@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "phy_bsc",
+    "name": "B.Sc. (Hons) Physics",
+    "degree": "Undergraduate",
+    "duration": "3/4 years",
+    "intake": "75 seats",
+    "eligibility": "10+2 with Physics and Mathematics (50% min)",
+    "admission_procedure": "CUET UG"
+  },
+  {
+    "programme_id": "phy_msc",
+    "name": "M.Sc. Physics",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "60 seats",
+    "eligibility": "B.Sc. with Physics as major/honours",
+    "admission_procedure": "CUET PG"
+  },
+  {
+    "programme_id": "phy_phd",
+    "name": "Ph.D. in Physics",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Sc. in Physics with 55% marks",
+    "admission_procedure": "VRET / NET / GATE"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "department_id": "political_science",
+  "name": "Department of Political Science and Public Administration",
+  "aliases": [
+    "Political Science",
+    "Pol Science",
+    "Public Administration"
+  ],
+  "school": "School of Studies of Social Sciences",
+  "dean": "Prof. Pravin Kumar Mishra",
+  "head_of_department": "Prof. Anupama Saxena",
+  "established": "1987",
+  "description": "Teaches Political Theory, Indian Government & Politics, Comparative Politics, International Relations, and Public Policy.",
+  "website": "https://www.ggu.ac.in/department/political-science",
+  "email": "politicalscience@ggu.ac.in",
+  "phone": "07752-260133",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/political-science",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

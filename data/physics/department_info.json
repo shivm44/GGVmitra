@@ -1,0 +1,24 @@
+{
+  "department_id": "physics",
+  "name": "Department of Pure and Applied Physics",
+  "aliases": [
+    "Physics",
+    "Pure & Applied Physics",
+    "Applied Physics"
+  ],
+  "school": "School of Studies of Physical Sciences",
+  "dean": "Prof. P.K. Bajpai",
+  "head_of_department": "Prof. P.K. Bajpai",
+  "established": "1995",
+  "description": "Focussed on Condensed Matter Physics, Nuclear Physics, Material Science, Nanotechnology, and Photonics with advanced laboratory facilities.",
+  "website": "https://www.ggu.ac.in/department/physics",
+  "email": "physicsggv@gmail.com",
+  "phone": "07752-260177",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/physics",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

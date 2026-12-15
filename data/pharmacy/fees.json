@@ -1,0 +1,26 @@
+{
+  "hostel": {
+    "boys": "Approx. ₹5,000 – ₹6,000 per semester (room + mess)",
+    "girls": "Approx. ₹5,000 – ₹6,000 per semester (room + mess)",
+    "note": "Hostel allocation is subject to seat availability. Apply separately via SAMARTH Portal."
+  },
+  "other_charges": {
+    "library_fee": "Included in semester fee",
+    "sports_fee": "Included in semester fee",
+    "exam_fee": "Included in semester fee",
+    "ATKT_fee": "Fee as per university rules",
+    "lab_fee": "Included in semester fee",
+    "bus_fee": "Included in semester fee",
+    "medical_fee": "Included in semester fee",
+    "cultural_fee": "Included in semester fee",
+    "internet_fee": "Included in semester fee"
+  },
+  "scholarships_that_cover_fees": [
+    "NSP (National Scholarship Portal) — covers full/partial tuition for SC/ST/OBC/EWS",
+    "Post-Matric Scholarship — State Government of Chhattisgarh",
+    "Central Sector Scholarship — for meritorious students",
+    "Sudama Scholarship — for economically weaker students (BPL card holders) in Chhattisgarh",
+    "University Merit-based Fee Waiver — for top-performing students (up to 100% tuition waiver)"
+  ],
+  "note": "GGV is a Central University. Fees are heavily subsidised compared to private institutions. Exact fees may be revised each session — always verify at www.ggu.ac.in."
+}

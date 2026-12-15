@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "pe_bped",
+    "name": "B.P.Ed. (Bachelor of Physical Education)",
+    "degree": "Undergraduate",
+    "duration": "2 years",
+    "intake": "100 seats",
+    "eligibility": "Graduation with 50% marks + physical fitness test",
+    "admission_procedure": "CUET PG + University Fitness Test"
+  },
+  {
+    "programme_id": "pe_mped",
+    "name": "M.P.Ed. (Master of Physical Education)",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "50 seats",
+    "eligibility": "B.P.Ed. with 50% marks + physical fitness test",
+    "admission_procedure": "CUET PG + University Fitness Test"
+  },
+  {
+    "programme_id": "pe_phd",
+    "name": "Ph.D. in Physical Education",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.P.Ed. with 55% marks",
+    "admission_procedure": "VRET / NET"
+  }
+]

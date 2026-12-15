@@ -1,0 +1,25 @@
+{
+  "department_id": "physical_education",
+  "name": "Department of Physical Education",
+  "aliases": [
+    "Physical Education",
+    "B.P.Ed",
+    "M.P.Ed",
+    "Sports"
+  ],
+  "school": "School of Studies of Education",
+  "dean": "Prof. C.S. Vazalwar",
+  "head_of_department": "Prof. Vishan Singh Rathore",
+  "established": "1985",
+  "description": "NCTE recognized department offering B.P.Ed., M.P.Ed., and Ph.D. with Olympic-grade sports ground, swimming pool, and athletic track.",
+  "website": "https://www.ggu.ac.in/department/physical-education",
+  "email": "physicaledu@ggu.ac.in",
+  "phone": "07752-260277",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/physical-education",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}
