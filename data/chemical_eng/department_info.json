@@ -1,0 +1,24 @@
+{
+  "department_id": "chemical_eng",
+  "name": "Department of Chemical Engineering",
+  "aliases": [
+    "Chemical Engineering",
+    "Chem Engg",
+    "Chemical"
+  ],
+  "school": "School of Studies of Engineering and Technology",
+  "dean": "Prof. M.K. Verma",
+  "head_of_department": "Dr. Sandeep Singh",
+  "established": "1997",
+  "description": "Offers AICTE-approved undergraduate and postgraduate courses in Chemical Engineering with thrust on separation processes, environmental engineering, and bio-fuels.",
+  "website": "https://www.ggu.ac.in/department/chemical-engineering",
+  "email": "chemical@ggu.ac.in",
+  "phone": "07752-260451",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/chemical-engineering",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

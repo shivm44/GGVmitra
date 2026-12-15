@@ -1,0 +1,13 @@
+[
+  {
+    "role": "Head of Department",
+    "name": "Dr. Sandeep Singh",
+    "email": "chemical@ggu.ac.in",
+    "phone": "07752-260451"
+  },
+  {
+    "role": "Dean of School",
+    "name": "Prof. M.K. Verma",
+    "school": "School of Studies of Engineering and Technology"
+  }
+]

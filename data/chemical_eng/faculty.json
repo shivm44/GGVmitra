@@ -1,0 +1,12 @@
+[
+  {
+    "faculty_id": "chemical_eng_fac_hod",
+    "name": "Dr. Sandeep Singh",
+    "designation": "Head of Department (HoD)",
+    "department": "Department of Chemical Engineering",
+    "email": "chemical@ggu.ac.in",
+    "profile_url": "https://www.ggu.ac.in/department/chemical-engineering",
+    "source_url": "https://www.ggu.ac.in/department/chemical-engineering",
+    "verification_date": "2026-11-01"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "econ_ba",
+    "name": "B.A. (Hons) Economics",
+    "degree": "Undergraduate",
+    "duration": "3/4 years",
+    "intake": "75 seats",
+    "eligibility": "10+2 with min 50%",
+    "admission_procedure": "CUET UG"
+  },
+  {
+    "programme_id": "econ_ma",
+    "name": "M.A. Economics",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "50 seats",
+    "eligibility": "Graduation with Economics as a subject with 50%",
+    "admission_procedure": "CUET PG"
+  },
+  {
+    "programme_id": "econ_phd",
+    "name": "Ph.D. in Economics",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "Master's in Economics with 55%",
+    "admission_procedure": "VRET / NET"
+  }
+]

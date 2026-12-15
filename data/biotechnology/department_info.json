@@ -1,0 +1,23 @@
+{
+  "department_id": "biotechnology",
+  "name": "Department of Biotechnology",
+  "aliases": [
+    "Biotechnology",
+    "Biotech"
+  ],
+  "school": "School of Studies of Interdisciplinary Education and Research",
+  "dean": "Prof. B.N. Tiwary",
+  "head_of_department": "Dr. Renu Bhatt",
+  "established": "1996",
+  "description": "State-of-the-art department with DBT-supported programmes covering Genetic Engineering, Microbial Technology, Bio-nanotechnology, and Molecular Diagnostics.",
+  "website": "https://www.ggu.ac.in/department/biotechnology",
+  "email": "biotech@ggu.ac.in",
+  "phone": "07752-260405",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/biotechnology",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

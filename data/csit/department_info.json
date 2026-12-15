@@ -1,0 +1,25 @@
+{
+  "department_id": "csit",
+  "name": "Department of Computer Science & Information Technology",
+  "aliases": [
+    "CSIT",
+    "Computer Science",
+    "Information Technology",
+    "CS & IT"
+  ],
+  "school": "School of Studies of Mathematical and Computational Science",
+  "dean": "Prof. P.P. Murthy",
+  "head_of_department": "Dr. Pushplata Pujari",
+  "established": "1990",
+  "description": "Established in 1990, CSIT offers BCA, B.Sc. (Computer Science), M.Sc. (Computer Science), MCA, and Ph.D. with AICTE approval.",
+  "website": "https://www.ggu.ac.in/department/csit",
+  "email": "csit.ppujari@ggu.ac.in",
+  "phone": "07752-260356",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/csit",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

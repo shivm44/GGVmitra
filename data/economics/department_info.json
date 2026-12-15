@@ -1,0 +1,24 @@
+{
+  "department_id": "economics",
+  "name": "Department of Economics",
+  "aliases": [
+    "Economics",
+    "B.A. Economics",
+    "M.A. Economics"
+  ],
+  "school": "School of Studies of Social Sciences",
+  "dean": "Prof. Pravin Kumar Mishra",
+  "head_of_department": "Prof. Manisha Dubey",
+  "established": "1989",
+  "description": "Dedicated to Microeconomics, Macroeconomics, Development Economics, Econometrics, and Public Finance.",
+  "website": "https://www.ggu.ac.in/department/economics",
+  "email": "economics@ggu.ac.in",
+  "phone": "07752-260131",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/economics",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

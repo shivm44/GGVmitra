@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "bot_bsc",
+    "name": "B.Sc. (Hons) Botany",
+    "degree": "Undergraduate",
+    "duration": "3/4 years",
+    "intake": "75 seats",
+    "eligibility": "10+2 with Biology (PCB) with min 50%",
+    "admission_procedure": "CUET UG"
+  },
+  {
+    "programme_id": "bot_msc",
+    "name": "M.Sc. Botany",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "60 seats",
+    "eligibility": "B.Sc. with Botany with min 50%",
+    "admission_procedure": "CUET PG"
+  },
+  {
+    "programme_id": "bot_phd",
+    "name": "Ph.D. in Botany",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Sc. in Botany/Plant Sciences with 55%",
+    "admission_procedure": "VRET / NET / GATE"
+  }
+]

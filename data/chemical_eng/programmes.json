@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "chem_btech",
+    "name": "B.Tech. Chemical Engineering",
+    "degree": "Undergraduate",
+    "duration": "4 years",
+    "intake": "60 seats",
+    "eligibility": "10+2 with PCM and valid JEE Main rank",
+    "admission_procedure": "JoSAA / CSAB Counselling"
+  },
+  {
+    "programme_id": "chem_mtech",
+    "name": "M.Tech. Chemical Engineering",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "18 seats",
+    "eligibility": "B.E./B.Tech. in Chemical Engg with GATE",
+    "admission_procedure": "CCMT / University Entrance"
+  },
+  {
+    "programme_id": "chem_eng_phd",
+    "name": "Ph.D. in Chemical Engineering",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.E./M.Tech. in Chemical Engg with 55%",
+    "admission_procedure": "VRET / GATE"
+  }
+]

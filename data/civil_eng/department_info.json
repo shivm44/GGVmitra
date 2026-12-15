@@ -1,0 +1,24 @@
+{
+  "department_id": "civil_eng",
+  "name": "Department of Civil Engineering",
+  "aliases": [
+    "Civil Engineering",
+    "Civil Engg",
+    "Civil"
+  ],
+  "school": "School of Studies of Engineering and Technology",
+  "dean": "Prof. M.K. Verma",
+  "head_of_department": "Dr. V.V.S. Suryanarayana",
+  "established": "2006",
+  "description": "Imparts professional engineering education in structural analysis, geotechnical engineering, water resources, and transportation.",
+  "website": "https://www.ggu.ac.in/department/civil-engineering",
+  "email": "civil@ggu.ac.in",
+  "phone": "07752-260452",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/civil-engineering",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

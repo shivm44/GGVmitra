@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "biotech_bsc",
+    "name": "B.Sc. (Hons) Biotechnology",
+    "degree": "Undergraduate",
+    "duration": "3/4 years",
+    "intake": "75 seats",
+    "eligibility": "10+2 with Biology/Biotech with min 50%",
+    "admission_procedure": "CUET UG"
+  },
+  {
+    "programme_id": "biotech_msc",
+    "name": "M.Sc. Biotechnology",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "60 seats",
+    "eligibility": "B.Sc. in Biological Sciences with min 50%",
+    "admission_procedure": "CUET PG / GAT-B"
+  },
+  {
+    "programme_id": "biotech_phd",
+    "name": "Ph.D. in Biotechnology",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Sc. in Biotechnology/Life Sciences with 55%",
+    "admission_procedure": "VRET / NET / GATE / DBT-JRF"
+  }
+]

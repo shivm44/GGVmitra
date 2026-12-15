@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "comm_bcom",
+    "name": "B.Com. (Hons)",
+    "degree": "Undergraduate",
+    "duration": "3/4 years",
+    "intake": "150 seats",
+    "eligibility": "10+2 with Commerce/Mathematics/Economics with min 50%",
+    "admission_procedure": "CUET UG (Accountancy + General Test)"
+  },
+  {
+    "programme_id": "comm_mcom",
+    "name": "M.Com. (Master of Commerce)",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "60 seats",
+    "eligibility": "B.Com (Hons) with min 50%",
+    "admission_procedure": "CUET PG via SAMARTH"
+  },
+  {
+    "programme_id": "comm_phd",
+    "name": "Ph.D. in Commerce",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Com with min 55%",
+    "admission_procedure": "VRET / NET / JRF"
+  }
+]

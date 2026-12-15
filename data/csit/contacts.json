@@ -1,0 +1,19 @@
+[
+  {
+    "role": "Head of Department",
+    "name": "Dr. Pushplata Pujari",
+    "email": "csit.ppujari@ggu.ac.in",
+    "phone": "8269076954"
+  },
+  {
+    "role": "Dean, Mathematical & Computational Science",
+    "name": "Prof. P.P. Murthy",
+    "email": "ppmurthy@gmail.com",
+    "phone": "9424168937"
+  },
+  {
+    "role": "Department Office",
+    "email": "centralggu@ggu.ac.in",
+    "phone": "07752-260356"
+  }
+]

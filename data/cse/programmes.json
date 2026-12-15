@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "cse_btech",
+    "name": "B.Tech. Computer Science & Engineering",
+    "degree": "Undergraduate",
+    "duration": "4 years",
+    "intake": "60 seats",
+    "eligibility": "10+2 with PCM + JEE Main score",
+    "admission_procedure": "JoSAA / CSAB Counselling"
+  },
+  {
+    "programme_id": "cse_mtech",
+    "name": "M.Tech. Computer Science & Engineering",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "18 seats",
+    "eligibility": "B.E./B.Tech in CSE/IT or MCA with GATE",
+    "admission_procedure": "CCMT / University entrance"
+  },
+  {
+    "programme_id": "cse_phd",
+    "name": "Ph.D. in Computer Science & Engineering",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Tech in CSE/IT with 55%",
+    "admission_procedure": "VRET / GATE"
+  }
+]

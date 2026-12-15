@@ -1,0 +1,225 @@
+{
+  "BCA (Bachelor of Computer Applications)": {
+    "duration": "4 years (8 semesters)",
+    "intake": "60 seats",
+    "eligibility": "10+2 with Mathematics / Science stream. Admission via CUET UG or Direct Admission.",
+    "fee_per_semester": "Approx. ₹32,000 per semester",
+    "total_approx_fee": "Approx. ₹2,50,000 for full programme",
+    "semesters": {
+      "Semester 1": [
+        "Programming Fundamentals- Theory and Lab",
+        "Cyber Education and Awareness",
+        "Programming in C- Theory and Lab",
+        "Machine Learning for Beginners",
+        "Office Automation"
+      ],
+      "Semester 2": [
+        "Data Structures using C++- Theory and Lab",
+        "Computing Essentials - Theory and Lab",
+        "Basics of AI",
+        "Fundamentals of Programming using C",
+        "Digital Awareness"
+      ],
+      "Semester 3": [
+        "Database Management Systems- Theory and Lab",
+        "principles of Operating Systems",
+        "Programming With Python- Theory and Lab",
+        "Data Science",
+        "Project Work II(Industrial training for 2 weeks)"
+      ],
+      "Semester 4": [
+        "Object Oriented Programming using Java- Theory and Lab",
+        "Discrete Structures",
+        "Web Application Development- Theory and Lab",
+        "Understanding Data Patterns - Theory and Lab"
+      ],
+      "Semester 5": [
+        "Advance Java Programming- Theory and Lab",
+        "Computer Graphics Using Python- Theory and Lab",
+        "IT Tools and Applications- Theory and Lab",
+        "Analysis and Design of Algorithms",
+        "Data Mining and Knowledge Discovery",
+        "Intro to Data Warehousing and Data Mining- Theory and Lab"
+      ],
+      "Semester 6": [
+        "AI and Machine Learning- Theory and Lab",
+        "Data Communication and Computer Networks",
+        "Principles of Animation- Theory and Lab",
+        "Theory of Computation",
+        "Modelling and Simulation"
+      ],
+      "Semester 7": [
+        "Soft Computing",
+        "Research Methodology",
+        "Augmented Reality and Virtual Reality",
+        "Seminar/Colloquium/Minor Project"
+      ],
+      "Semester 8": [
+        "Digital Image Processing and Computer Vision",
+        "Major Research Project"
+      ]
+    }
+  },
+  "M.Sc. (Computer Science)": {
+    "duration": "2 years (4 semesters)",
+    "intake": "30 seats",
+    "eligibility": "B.Sc. / BCA / B.Tech in CS or related field. Admission via CUET PG.",
+    "fee_per_semester": "Approx. ₹12,000 per semester",
+    "total_approx_fee": "Approx. ₹48,000 for full programme",
+    "semesters": {
+      "Semester 1": [
+        "Design of Operating System",
+        "Artificial Intelligence",
+        "Relational Database Management Systems- Theory and Lab",
+        "Programming in C/C++",
+        "Soft Computing"
+      ],
+      "Semester 2": [
+        "Design & Analysis of Algorithms",
+        "Machine Learning",
+        "Neural Networks and Deep Learning",
+        "Web Technology- Theory and Lab",
+        "Research Methodology"
+      ],
+      "Semester 3": [
+        "Computer Graphics and Multimedia",
+        "Compiler Design",
+        "Data Mining and Data Warehousing- Theory and Lab",
+        "Advance Programming in Java",
+        "Network Security"
+      ],
+      "Semester 4": [
+        "Dissertation / Major Project"
+      ]
+    }
+  },
+  "MCA (Master of Computer Applications)": {
+    "duration": "2 years (4 semesters)",
+    "intake": "75 seats (AICTE approved)",
+    "eligibility": "Graduation in any stream with Mathematics at 10+2 or graduation level. Admission via CUET PG.",
+    "fee_per_semester": "Approx. ₹15,000 – ₹16,000 per semester",
+    "total_approx_fee": "Approx. ₹55,000 – ₹60,000 for full programme",
+    "semesters": {
+      "Semester 1": [
+        "Artificial Intelligence",
+        "Advance JAVA",
+        "Computer Networks",
+        "Database Management Systems",
+        "Probability & Statistics",
+        "Operating Systems"
+      ],
+      "Semester 2": [
+        "Neural Networks and Deep Learning",
+        "Cloud Computing",
+        "Optimization Techniques",
+        "Pattern Recognition",
+        "Design & Analysis of Algorithms",
+        "Image Processing",
+        "Software Engineering",
+        "Minor Project"
+      ],
+      "Semester 3": [
+        "Machine Learning",
+        "Computer Graphics and Multimedia",
+        "Data Mining and Data Warehousing",
+        "Big Data Analytics",
+        "Compiler Design",
+        "Data science using Python",
+        "Advanced Operating Systems",
+        "Minor Project"
+      ],
+      "Semester 4": [
+        "Major Project"
+      ]
+    }
+  },
+  "Ph.D. (Computer Science / IT)": {
+    "duration": "Minimum 3 years",
+    "intake": "As per supervisor availability",
+    "eligibility": "M.Sc. CS/IT / MCA / M.Tech with minimum 55% marks. Admission via VRET (university entrance test). UGC-NET / GATE / JRF holders may be exempted from VRET.",
+    "fee_per_semester": "Approx. ₹12,000 – ₹13,000 per semester (varies)",
+    "research_areas": [
+      "Machine Learning",
+      "Deep Learning",
+      "Soft Computing",
+      "Natural Language Processing",
+      "Image Processing",
+      "Network Security",
+      "IoT",
+      "Big Data",
+      "Computer Vision"
+    ],
+    "fellowship": "JRF/SRF fellowships available for eligible NET/GATE qualified students."
+  },
+  "B.Sc. (Computer Science)": {
+    "duration": "3 years (6 semesters)/4 years (8 semesters) with exit option after 6 semesters",
+    "intake": "75 seats",
+    "eligibility": "10+2 with Mathematics / Science stream. Admission via CUET UG.",
+    "fee_per_semester": "Approx. ₹4,500 - ₹5,500 per semester (government subsidised)",
+    "total_approx_fee": "Approx. ₹30,000 for full 3-year programme",
+    "semesters": {
+      "Semester 1": [
+        "Digital Electronics",
+        "Basic of Programming- Theory and Lab",
+        "Programming in C- Theory and Lab",
+        "Fundamental ICT",
+        "Office Automation",
+        "Cyber Education and Awareness",
+        "Machine Learning for Beginners"
+      ],
+      "Semester 2": [
+        "Data Structures and Algorithms- Theory and Lab",
+        "Digital Literacy- Theory and Lab",
+        "Basics of AI",
+        "Fundamentals of Programming using C",
+        "Digital Awareness"
+      ],
+      "Semester 3": [
+        "Operating Systems",
+        "Relational Database Management Systems - Theory and Lab",
+        "Programming With Python- Theory and Lab",
+        "Data Science"
+      ],
+      "Semester 4": [
+        "Object Oriented Programming using Java- Theory and Lab",
+        "Computer Networks II",
+        "Discrete Structures",
+        "Web Application Design- Theory and Lab",
+        "Data Analysis and Visualization- Theory and Lab"
+      ],
+      "Semester 5": [
+        "Advance Java Programming- Theory and Lab",
+        "Computer Graphics Using Python- Theory and Lab",
+        "Algorithm Design and Analysis",
+        "Data Mining and Knowledge Discovery",
+        "Intro to Data Warehousing and Data Mining- Theory and Lab",
+        "Open Source and Application Software- Theory and Lab"
+      ],
+      "Semester 6 (Exit UG)": [
+        "AI and Machine Learning- Theory and Lab",
+        "Data Communication and Computer Networks",
+        "Vocatinal(To be Offered by Other Department)",
+        "Theory of Computation",
+        "Modelling and Simulation",
+        "Basic of Animation- Theory and Lab"
+      ],
+      "Semester 7": [
+        "Quantum Computing",
+        "Big Data and Analytics",
+        "Multimedia and Animation",
+        "Information and Network Security",
+        "Information retrieval and Web Mining",
+        "Internet of Things (IoT)"
+      ],
+      "Semester 8": [
+        "Microsoft .Net Technologies",
+        "Blockchain Technology",
+        "Augmented Reality and Virtual Reality",
+        "Digital Image Processing",
+        "Cloud Computing",
+        "Computational Thinking",
+        "Prompt Engineering"
+      ]
+    }
+  }
+}

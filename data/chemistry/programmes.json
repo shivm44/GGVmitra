@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "chem_bsc",
+    "name": "B.Sc. (Hons) Chemistry",
+    "degree": "Undergraduate",
+    "duration": "3/4 years",
+    "intake": "75 seats",
+    "eligibility": "10+2 with Chemistry/Science (50% min)",
+    "admission_procedure": "CUET UG"
+  },
+  {
+    "programme_id": "chem_msc",
+    "name": "M.Sc. Chemistry",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "60 seats",
+    "eligibility": "B.Sc. with Chemistry (50% min)",
+    "admission_procedure": "CUET PG"
+  },
+  {
+    "programme_id": "chem_phd",
+    "name": "Ph.D. in Chemistry",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Sc. in Chemistry with 55% marks",
+    "admission_procedure": "VRET / NET / GATE"
+  }
+]

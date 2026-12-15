@@ -1,0 +1,23 @@
+{
+  "department_id": "chemistry",
+  "name": "Department of Chemistry",
+  "aliases": [
+    "Chemistry",
+    "Chem"
+  ],
+  "school": "School of Studies of Physical Sciences",
+  "dean": "Prof. P.K. Bajpai",
+  "head_of_department": "Dr. Charu Arora",
+  "established": "2009",
+  "description": "Actively involved in chemical education, green chemistry, material science, polymer science, and medicinal chemistry.",
+  "website": "https://www.ggu.ac.in/department/chemistry",
+  "email": "chemistryggv@gmail.com",
+  "phone": "07752-260488",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/chemistry",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

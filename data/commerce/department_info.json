@@ -1,0 +1,24 @@
+{
+  "department_id": "commerce",
+  "name": "Department of Commerce",
+  "aliases": [
+    "Commerce",
+    "B.Com",
+    "M.Com"
+  ],
+  "school": "School of Studies of Commerce and Management",
+  "dean": "Prof. Ashok Kumar Mishra",
+  "head_of_department": "Prof. Budheshwar Prasad Singhraul",
+  "established": "1987",
+  "description": "Fosters financial literacy, accounting, taxation, corporate governance, and econometric research with high student placement in banking and finance.",
+  "website": "https://www.ggu.ac.in/department/commerce",
+  "email": "commerceggv@gmail.com",
+  "phone": "07752-260186",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/commerce",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

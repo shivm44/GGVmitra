@@ -1,0 +1,23 @@
+{
+  "department_id": "botany",
+  "name": "Department of Botany",
+  "aliases": [
+    "Botany",
+    "Plant Biology"
+  ],
+  "school": "School of Studies of Life Sciences",
+  "dean": "Prof. L.V.K.S. Bhaskar",
+  "head_of_department": "Prof. S.K. Shahi",
+  "established": "2009",
+  "description": "Focuses on Plant Physiology, Plant Biotechnology, Medicinal Plants, Taxonomy, Mycology, and Plant Pathology.",
+  "website": "https://www.ggu.ac.in/department/botany",
+  "email": "botany@ggu.ac.in",
+  "phone": "07752-260162",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/botany",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

@@ -1,0 +1,24 @@
+{
+  "department_id": "cse",
+  "name": "Department of Computer Science & Engineering",
+  "aliases": [
+    "CSE",
+    "Computer Science & Engineering",
+    "B.Tech CSE"
+  ],
+  "school": "School of Studies of Engineering and Technology",
+  "dean": "Prof. M.K. Verma",
+  "head_of_department": "Dr. Alok Kumar Singh Kushwaha",
+  "established": "1997",
+  "description": "Houses B.Tech, M.Tech, and Ph.D. programmes in Computer Science and Engineering with advanced labs in AI, Big Data, and Cyber Security.",
+  "website": "https://www.ggu.ac.in/department/computer-science-and-engineering",
+  "email": "cse@ggu.ac.in",
+  "phone": "07752-260453",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/computer-science-and-engineering",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}
