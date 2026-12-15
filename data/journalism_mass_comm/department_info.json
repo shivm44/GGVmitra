@@ -1,0 +1,25 @@
+{
+  "department_id": "journalism_mass_comm",
+  "name": "Department of Journalism and Mass Communication",
+  "aliases": [
+    "Journalism",
+    "Mass Communication",
+    "JMC",
+    "Media"
+  ],
+  "school": "School of Studies of Arts",
+  "dean": "Prof. Brajesh Tiwari",
+  "head_of_department": "Dr. Gopa Bagchi",
+  "established": "1988",
+  "description": "Trains students in Print Journalism, Broadcast Media, Digital Reporting, Public Relations, and Media Ethics with an in-house studio setup.",
+  "website": "https://www.ggu.ac.in/department/journalism",
+  "email": "journalism@ggu.ac.in",
+  "phone": "07752-260124",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/journalism",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

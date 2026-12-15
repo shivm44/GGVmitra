@@ -1,0 +1,13 @@
+[
+  {
+    "role": "Head of Department",
+    "name": "Dr. Anurag Chauhan",
+    "email": "english@ggu.ac.in",
+    "phone": "07752-260122"
+  },
+  {
+    "role": "Dean of School",
+    "name": "Prof. Brajesh Tiwari",
+    "school": "School of Studies of Arts"
+  }
+]

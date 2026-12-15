@@ -1,0 +1,24 @@
+{
+  "department_id": "ipe",
+  "name": "Department of Industrial & Production Engineering",
+  "aliases": [
+    "IPE",
+    "Industrial and Production Engineering",
+    "Production Engg"
+  ],
+  "school": "School of Studies of Engineering and Technology",
+  "dean": "Prof. M.K. Verma",
+  "head_of_department": "Dr. Sharad Chandra Srivastava",
+  "established": "1997",
+  "description": "Focussed on Modern Manufacturing, Supply Chain Optimization, Operations Research, and Industry 4.0 applications.",
+  "website": "https://www.ggu.ac.in/department/industrial-and-production-engineering",
+  "email": "ipe@ggu.ac.in",
+  "phone": "07752-260456",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/industrial-and-production-engineering",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "forestry_bsc",
+    "name": "B.Sc. (Hons) Forestry",
+    "degree": "Undergraduate",
+    "duration": "4 years",
+    "intake": "75 seats",
+    "eligibility": "10+2 with Science (PCB/PCM) with 50%",
+    "admission_procedure": "CUET UG via SAMARTH"
+  },
+  {
+    "programme_id": "forestry_msc",
+    "name": "M.Sc. Forestry & Environmental Science",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "50 seats",
+    "eligibility": "B.Sc. Forestry/Agriculture/Biology with 50%",
+    "admission_procedure": "CUET PG via SAMARTH"
+  },
+  {
+    "programme_id": "forestry_phd",
+    "name": "Ph.D. in Forestry",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Sc. Forestry with 55%",
+    "admission_procedure": "VRET / NET / ICAR"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "department_id": "it_eng",
+  "name": "Department of Information Technology",
+  "aliases": [
+    "IT",
+    "B.Tech IT",
+    "Information Technology Engineering"
+  ],
+  "school": "School of Studies of Engineering and Technology",
+  "dean": "Prof. M.K. Verma",
+  "head_of_department": "Dr. Rohit Raja",
+  "established": "2000",
+  "description": "Imparts engineering training in Software Engineering, Cloud Computing, Distributed Database Systems, and Network Architecture.",
+  "website": "https://www.ggu.ac.in/department/information-technology",
+  "email": "it@ggu.ac.in",
+  "phone": "07752-260457",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/information-technology",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "faculty_id": "it_eng_fac_hod",
+    "name": "Dr. Rohit Raja",
+    "designation": "Head of Department (HoD)",
+    "department": "Department of Information Technology",
+    "email": "it@ggu.ac.in",
+    "profile_url": "https://www.ggu.ac.in/department/information-technology",
+    "source_url": "https://www.ggu.ac.in/department/information-technology",
+    "verification_date": "2026-11-01"
+  }
+]

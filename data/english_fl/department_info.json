@@ -1,0 +1,25 @@
+{
+  "department_id": "english_fl",
+  "name": "Department of English and Foreign Languages",
+  "aliases": [
+    "English",
+    "EFL",
+    "Foreign Languages",
+    "Department of English"
+  ],
+  "school": "School of Studies of Arts",
+  "dean": "Prof. Brajesh Tiwari",
+  "head_of_department": "Dr. Anurag Chauhan",
+  "established": "1990",
+  "description": "Provides instruction in British, American, Indian English Literature, Linguistics, Critical Theory, and Communicative English.",
+  "website": "https://www.ggu.ac.in/department/english",
+  "email": "english@ggu.ac.in",
+  "phone": "07752-260122",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/english",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

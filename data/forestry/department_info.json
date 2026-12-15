@@ -1,0 +1,25 @@
+{
+  "department_id": "forestry",
+  "name": "Department of Forestry, Wildlife & Environmental Sciences",
+  "aliases": [
+    "Forestry",
+    "Wildlife",
+    "Environmental Sciences",
+    "Forestry Department"
+  ],
+  "school": "School of Studies of Natural Resources",
+  "dean": "Prof. S.C. Tiwari",
+  "head_of_department": "Dr. Garima Tiwari",
+  "established": "1989",
+  "description": "Premier department for forestry and environmental conservation research in central India, covering Silviculture, Forest Ecology, Remote Sensing, and Wildlife Biology.",
+  "website": "https://www.ggu.ac.in/department/forestry",
+  "email": "forestry@ggu.ac.in",
+  "phone": "07752-260078",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/forestry",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

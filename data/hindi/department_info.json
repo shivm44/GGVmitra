@@ -1,0 +1,23 @@
+{
+  "department_id": "hindi",
+  "name": "Department of Hindi",
+  "aliases": [
+    "Hindi",
+    "Department of Hindi"
+  ],
+  "school": "School of Studies of Arts",
+  "dean": "Prof. Brajesh Tiwari",
+  "head_of_department": "Prof. Devendra Kumar Singh",
+  "established": "1987",
+  "description": "Devoted to classical, medieval, and modern Hindi literature, linguistics, translation, and folk literature of Chhattisgarh.",
+  "website": "https://www.ggu.ac.in/department/hindi",
+  "email": "hindi@ggu.ac.in",
+  "phone": "07752-260123",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/hindi",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

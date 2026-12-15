@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "forensic_bsc",
+    "name": "B.Sc. (Hons) Forensic Science",
+    "degree": "Undergraduate",
+    "duration": "3/4 years",
+    "intake": "60 seats",
+    "eligibility": "10+2 with Science (PCB/PCM) with min 50%",
+    "admission_procedure": "CUET UG via SAMARTH"
+  },
+  {
+    "programme_id": "forensic_msc",
+    "name": "M.Sc. Forensic Science",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "40 seats",
+    "eligibility": "B.Sc. in Forensic Science or Science with 50%",
+    "admission_procedure": "CUET PG"
+  },
+  {
+    "programme_id": "forensic_phd",
+    "name": "Ph.D. in Forensic Science",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Sc. in Forensic Science with 55%",
+    "admission_procedure": "VRET / NET / GATE"
+  }
+]

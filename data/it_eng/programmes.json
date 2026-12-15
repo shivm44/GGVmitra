@@ -1,0 +1,20 @@
+[
+  {
+    "programme_id": "it_btech",
+    "name": "B.Tech. Information Technology",
+    "degree": "Undergraduate",
+    "duration": "4 years",
+    "intake": "60 seats",
+    "eligibility": "10+2 with PCM + JEE Main",
+    "admission_procedure": "JoSAA / CSAB Counselling"
+  },
+  {
+    "programme_id": "it_phd",
+    "name": "Ph.D. in Information Technology",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Tech in IT/CSE with 55%",
+    "admission_procedure": "VRET / GATE"
+  }
+]

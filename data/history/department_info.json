@@ -1,0 +1,24 @@
+{
+  "department_id": "history",
+  "name": "Department of History",
+  "aliases": [
+    "History",
+    "Ancient History",
+    "Modern History"
+  ],
+  "school": "School of Studies of Social Sciences",
+  "dean": "Prof. Pravin Kumar Mishra",
+  "head_of_department": "Prof. Pravin Kumar Mishra",
+  "established": "1996",
+  "description": "Engaged in teaching and research on Ancient Indian History, Medieval India, Modern India, and regional historical heritage of Chhattisgarh.",
+  "website": "https://www.ggu.ac.in/department/history",
+  "email": "history@ggu.ac.in",
+  "phone": "07752-260132",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/history",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

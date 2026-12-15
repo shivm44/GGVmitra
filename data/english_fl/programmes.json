@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "eng_ba",
+    "name": "B.A. (Hons) English",
+    "degree": "Undergraduate",
+    "duration": "3/4 years",
+    "intake": "75 seats",
+    "eligibility": "10+2 in any stream with min 50%",
+    "admission_procedure": "CUET UG (English domain)"
+  },
+  {
+    "programme_id": "eng_ma",
+    "name": "M.A. English",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "50 seats",
+    "eligibility": "Graduation with English as a subject with min 50%",
+    "admission_procedure": "CUET PG via SAMARTH"
+  },
+  {
+    "programme_id": "eng_phd",
+    "name": "Ph.D. in English",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.A. in English with 55%",
+    "admission_procedure": "VRET / NET / JRF"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "department_id": "forensic_science",
+  "name": "Department of Forensic Science",
+  "aliases": [
+    "Forensic Science",
+    "Forensics",
+    "Criminology"
+  ],
+  "school": "School of Studies of Interdisciplinary Education and Research",
+  "dean": "Prof. B.N. Tiwary",
+  "head_of_department": "Dr. Sudhir Yadav",
+  "established": "2012",
+  "description": "Offers specialized crime investigation training, Forensic Chemistry, Forensic Toxicology, Questioned Documents, Cyber Forensics, and DNA Profiling.",
+  "website": "https://www.ggu.ac.in/department/forensic-science",
+  "email": "forensic@ggu.ac.in",
+  "phone": "07752-260406",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/forensic-science",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

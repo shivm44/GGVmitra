@@ -1,0 +1,13 @@
+[
+  {
+    "role": "Head of Department",
+    "name": "Prof. Devendra Kumar Singh",
+    "email": "hindi@ggu.ac.in",
+    "phone": "07752-260123"
+  },
+  {
+    "role": "Dean of School",
+    "name": "Prof. Brajesh Tiwari",
+    "school": "School of Studies of Arts"
+  }
+]
