@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ggv-ai-helpdesk
+    env: python
+    buildCommand: pip install -r requirements.txt && python nltk_setup.py && python build_data_repository.py
+    startCommand: gunicorn app:app --workers 2 --timeout 60 --bind 0.0.0.0:$PORT
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: FLASK_ENV
+        value: production
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash
+      - key: GEMINI_API_KEY
+        sync: false

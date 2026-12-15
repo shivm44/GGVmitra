@@ -14,7 +14,7 @@
 
 ## 1. Project Overview
 
-**GGV AI Helpdesk** (upgraded from CSITmitra v4.1 to v5.0) is a university-wide, multilingual, retrieval-augmented generation (RAG) assistant designed for students, applicants, and faculty of Guru Ghasidas Vishwavidyalaya.
+**GGVmitra** (GGV AI Helpdesk) is a university-wide, multilingual, retrieval-augmented generation (RAG) assistant designed for students, applicants, and faculty of Guru Ghasidas Vishwavidyalaya.
 
 While the original application supported only the CSIT Department, the upgraded system spans **all 33 academic departments across the university's 11 Schools of Studies**, verified against official university documents and Samarth portal records.
 
@@ -89,7 +89,7 @@ While the original application supported only the CSIT Department, the upgraded 
 ## 3. Directory Structure
 
 ```
-CSITmitra/
+GGVmitra/
 ├── app.py                      # Root entrypoint
 ├── requirements.txt            # Python dependencies
 ├── Procfile                    # Production process definition (Render / Railway)
@@ -164,7 +164,7 @@ CSITmitra/
 ### 1. Clone & Enter Directory
 ```bash
 git clone <repository_url>
-cd CSITmitra
+cd GGVmitra
 ```
 
 ### 2. Create and Activate Virtual Environment
