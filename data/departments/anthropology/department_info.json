@@ -1,0 +1,24 @@
+{
+  "department_id": "anthropology",
+  "name": "Department of Anthropology & Tribal Development",
+  "aliases": [
+    "Anthropology",
+    "Tribal Development",
+    "Anthropology & Tribal Dev"
+  ],
+  "school": "School of Studies of Life Sciences",
+  "dean": "Prof. L.V.K.S. Bhaskar",
+  "head_of_department": "Prof. Nilakantha Panigrahi",
+  "established": "1989",
+  "description": "Pioneering centre for Biological Anthropology, Socio-cultural Anthropology, Archeological Anthropology, and indigenous tribal studies in central India.",
+  "website": "https://www.ggu.ac.in/department/anthropology",
+  "email": "anthropology@ggu.ac.in",
+  "phone": "07752-260161",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/anthropology",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}
