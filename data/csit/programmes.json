@@ -1,0 +1,56 @@
+[
+  {
+    "programme_id": "csit_bca",
+    "name": "BCA (Bachelor of Computer Applications)",
+    "degree": "Undergraduate",
+    "duration": "4 years (8 semesters)",
+    "intake": "60 seats",
+    "eligibility": "10+2 with Mathematics / Science stream. Admission via CUET UG.",
+    "admission_procedure": "CUET UG score followed by counselling via SAMARTH portal.",
+    "fee_per_semester": "Approx. ₹32,000 per semester",
+    "total_approx_fee": "Approx. ₹2,50,000 for full programme"
+  },
+  {
+    "programme_id": "csit_bsc_cs",
+    "name": "B.Sc. (Computer Science)",
+    "degree": "Undergraduate",
+    "duration": "3 years (6 semesters) / 4 years (8 semesters) with exit option after 6 semesters",
+    "intake": "75 seats",
+    "eligibility": "10+2 with Mathematics / Science stream. Admission via CUET UG.",
+    "admission_procedure": "CUET UG score followed by counselling via SAMARTH portal.",
+    "fee_per_semester": "Approx. ₹4,500 - ₹5,500 per semester (government subsidised)",
+    "total_approx_fee": "Approx. ₹30,000 for full 3-year programme"
+  },
+  {
+    "programme_id": "csit_msc_cs",
+    "name": "M.Sc. (Computer Science)",
+    "degree": "Postgraduate",
+    "duration": "2 years (4 semesters)",
+    "intake": "30 seats",
+    "eligibility": "B.Sc. / BCA / B.Tech in CS or related field. Admission via CUET PG.",
+    "admission_procedure": "CUET PG score followed by SAMARTH portal registration.",
+    "fee_per_semester": "Approx. ₹12,000 per semester",
+    "total_approx_fee": "Approx. ₹48,000 for full programme"
+  },
+  {
+    "programme_id": "csit_mca",
+    "name": "MCA (Master of Computer Applications)",
+    "degree": "Postgraduate",
+    "duration": "2 years (4 semesters)",
+    "intake": "75 seats (AICTE approved)",
+    "eligibility": "Graduation in any stream with Mathematics at 10+2 or graduation level. Admission via CUET PG.",
+    "admission_procedure": "CUET PG score followed by SAMARTH portal registration.",
+    "fee_per_semester": "Approx. ₹15,000 – ₹16,000 per semester",
+    "total_approx_fee": "Approx. ₹55,000 – ₹60,000 for full programme"
+  },
+  {
+    "programme_id": "csit_phd",
+    "name": "Ph.D. (Computer Science / IT)",
+    "degree": "Doctoral",
+    "duration": "Minimum 3 years",
+    "intake": "As per supervisor vacancy",
+    "eligibility": "M.Sc. CS/IT / MCA / M.Tech with minimum 55% marks (50% for SC/ST/OBC/PWD).",
+    "admission_procedure": "Admission via VRET (university entrance test) or direct interview for UGC-NET/GATE/JRF.",
+    "fee_per_semester": "Approx. ₹12,000 – ₹13,000 per semester"
+  }
+]

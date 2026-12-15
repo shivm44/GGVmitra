@@ -1,0 +1,258 @@
+[
+  {
+    "name": "Prof. P.P. Murthy",
+    "designation": "Dean of School of Studies of Mathematical and Computational Science ",
+    "email_1": "deanschoolofmcs@gmail.com",
+    "email_2": "ppmurthy@gmail.com",
+    "phone": "9424168937",
+    "notable": "Google Scholar citations: 1000+ , Widely published in international journals. Active research collaborations with national institutions.",
+    "google_scholar": "https://scholar.google.com/citations?user=2A9EM0gAAAAJ&hl=en"
+  },
+  {
+    "name": "Prof. A.K. Saxena",
+    "designation": "Professor",
+    "qualification": "Ph.D. from Jiwaji University, Gwalior",
+    "email": "amitsaxena65@rediffmail.com",
+    "phone": "9425222744",
+    "specialization": "Pattern Recognition, Data Mining, Machine Learning, Image Processing, Neural Networks",
+    "subjects_taught": [
+      "Pattern Recognition",
+      "Data Mining",
+      "Machine Learning",
+      "Soft Computing"
+    ],
+    "notable": "Google Scholar citations: 2,537+. Senior-most faculty; extensively published in IEEE, Springer, and international journals. Collaborated with researchers in Taiwan, Hong Kong, and globally.",
+    "google_scholar": "https://scholar.google.com/citations?user=xkg-4nYAAAAJ"
+  },
+  {
+    "name": "Dr. Babita Majhi",
+    "designation": "Associate Professor",
+    "qualification": "Ph.D. in Computer Science",
+    "email": "babita.majhi@gmail.com",
+    "phone": "9098715203",
+    "specialization": "Signal Processing, Soft Computing, Neural Networks, Evolutionary Algorithms",
+    "subjects_taught": [
+      "Artificial Intelligence",
+      "Soft Computing",
+      "Neural Networks",
+      "Research Methodology"
+    ],
+    "notable": "Widely published in international journals. Active research collaborations with national institutions.",
+    "google_scholar": "Available on Google Scholar (search: Babita Majhi GGV)"
+  },
+  {
+    "name": "Dr. Santosh Kumar Majhi",
+    "designation": "Associate Professor",
+    "qualification": "Ph.D. in Computer Science",
+    "email": "smajhi.csit@ggu.ac.in",
+    "phone": "9438403651",
+    "specialization": "Soft Computing, Machine Learning, Pattern Recognition, Nature-Inspired Algorithms",
+    "subjects_taught": [
+      "Machine Learning",
+      "Pattern Recognition",
+      "Soft Computing",
+      "Data Mining"
+    ],
+    "notable": "Google Scholar citations: 1,339+. ORCID: 0000-0002-8887-6933. Joined GGV in November 2023.",
+    "google_scholar": "scholar.google.co.in — search: Santosh Kumar Majhi"
+  },
+  {
+    "name": "Dr. Pushplata Pujari",
+    "designation": "Head of Department (HoD) & Professor",
+    "qualification": "Ph.D. in Computer Science",
+    "email": "csit.ppujari@ggu.ac.in",
+    "phone": "8269076954",
+    "specialization": "Machine Learning, Deep Learning, Image Processing, Plant Recognition using CNN",
+    "subjects_taught": [
+      "Machine Learning",
+      "Deep Learning",
+      "Image Processing",
+      "Python Programming"
+    ],
+    "notable": "Published research on CNN-based plant recognition (VGG16, ResNet101). Work on oil spill classification using Random Forest and XGBoost."
+  },
+  {
+    "name": "Shreemat Kumar Dash",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D",
+    "email": "dash.shreemat786@gmail.com",
+    "phone": "9853674335",
+    "specialization": "Network Fundamental & Reference Model, Data communication & mobile Computing, Data Structure, Software Engineering, RDBMS and SQL, Operating System, C, C++, Java Programming and OOPs Concept, Machine Learning, Artificial Intelligence and Neural Network",
+    "subjects_taught": [
+      "Artificial Intelligence",
+      "Optimization Techniques",
+      "Machine Learning",
+      "Basics of Programming in C/C++/Python"
+    ],
+    "notable": "Listed under teaching staff, Dept. of CSIT, GGU Bilaspur."
+  },
+  {
+    "name": "Dr. Shrabanti Mandal",
+    "designation": "Associate Professor",
+    "qualification": "Ph.D. from NIT Durgapur",
+    "email": "shrabanti.mandal@ggu.ac.in",
+    "phone": "7006435642",
+    "specialization": "Data Mining, Fuzzy Systems",
+    "subjects_taught": [
+      "JAVA"
+    ],
+    "notable": "Google Scholar citations: 84+. Earlier affiliated with NIT Durgapur.",
+    "google_scholar": "https://scholar.google.com/citations?user=nc_n7aUAAAAJ"
+  },
+  {
+    "name": "Dr. Rajwant Singh Rao",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "email": "rajwantrao@gmail.com",
+    "phone": "8827572070",
+    "specialization": "Computer Networks, Information Security, Cryptography",
+    "subjects_taught": [
+      "Computer Networks",
+      "Network Security",
+      "Cryptography",
+      "Operating Systems"
+    ],
+    "notable": "Joined CSIT dept. in December 2019."
+  },
+  {
+    "name": "Dr. Ratnesh Prasad Srivastava",
+    "designation": "Associate Professor",
+    "qualification": "Ph.D.",
+    "email": "ratnesh.csit@ggu.ac.in",
+    "phone": "6397843727",
+    "specialization": "Machine Learning, Data Science, IoT, Robotics, Image Processing, NLP",
+    "subjects_taught": [
+      "Data Science",
+      "Machine Learning",
+      "Advanced Java",
+      "Research Methodology"
+    ],
+    "notable": "Google Scholar citations: 134+",
+    "personal_website": "ratnesh-srivastava.github.io",
+    "google_scholar": "https://scholar.google.com/citations?user=yxPSo-QAAAAJ"
+  },
+  {
+    "name": "Dr. Amitesh Kumar Jha",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "email": "amitesh2911@yahoo.co.in",
+    "phone": "09827930291",
+    "specialization": "Database Systems, Data Mining, Information Retrieval",
+    "subjects_taught": [
+      "Database Management Systems",
+      "Data Mining",
+      "Data Warehousing",
+      "SQL & NoSQL"
+    ],
+    "notable": "Active in departmental academic activities and curriculum development."
+  },
+  {
+    "name": "Dr. Sushma Jaiswal",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "email": "jaiswal1302@gmail.com",
+    "phone": "9993781013",
+    "specialization": "Natural Language Processing, Data Mining, Text Analytics",
+    "subjects_taught": [
+      "Natural Language Processing",
+      "Data Mining",
+      "Web Technologies",
+      "Algorithms"
+    ],
+    "notable": "Research focused on NLP applications and text classification."
+  },
+  {
+    "name": "Dr. Akhilesh Kumar Shrivas",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.; M.Tech (CSE) — JNTU Hyderabad",
+    "email": "proffshrivas@gmail.com",
+    "phone": "9098174759",
+    "specialization": "Machine Learning, Feature Selection, Data Science, High-Dimensional Data",
+    "subjects_taught": [
+      "Machine Learning",
+      "Data Science",
+      "Programming in C",
+      "Design & Analysis of Algorithms"
+    ],
+    "notable": "Scopus Author ID: 57211027423. Google Scholar citations: 723+. Joined December 2019.",
+    "google_scholar": "scholar.google.com — search: Akhilesh Kumar Shrivas"
+  },
+  {
+    "name": "Dr. Vikas Kumar Pandey",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "email": "vikaspandeymmyvv@gmail.com",
+    "phone": "9303338726",
+    "specialization": "Computer Vision, Deep Learning, Feature Extraction",
+    "subjects_taught": [
+      "Computer Vision",
+      "Deep Learning",
+      "Digital Image Processing",
+      "Python"
+    ],
+    "notable": "Published a patent (No. 202421079026A) on feature selection in high-dimensional datasets (2024). Filed Oct 2024, Published Nov 2024.",
+    "orcid": "0000-0000-5612-7586"
+  },
+  {
+    "name": "Dr. Vineet Kumar Awasthi",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "email": "proffvineet@gmail.com",
+    "phone": "9926709807",
+    "specialization": "Cloud Computing, Network Security, Distributed Systems",
+    "subjects_taught": [
+      "Cloud Computing",
+      "Network Security",
+      "Distributed Systems",
+      "Computer Networks"
+    ],
+    "notable": "Research in cloud architecture and security frameworks."
+  },
+  {
+    "name": "Mr. Prashant Vaishnav",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech (CSE) — JNTU Hyderabad",
+    "email": "prashanth.vaishnav@gmail.com",
+    "phone": "9131922305",
+    "specialization": "Deep Learning, Plant Disease Detection, Convolutional Neural Networks",
+    "subjects_taught": [
+      "Deep Learning",
+      "Machine Learning",
+      "C Programming",
+      "Data Structures"
+    ],
+    "notable": "Patent filed (2024): 'A Feature Selection System with Incremental Feature Clustering in High Dimensional Dataset' — Patent No. 202421079026A. Published in IJCA Vol. 187, 2025.",
+    "joined": "December 2019"
+  },
+  {
+    "name": "Mr. Vivek Kumar Sarthe",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech",
+    "email": "vivek.sarathe@ggu.ac.in",
+    "phone": "7773050900",
+    "specialization": "Algorithms, Theory of Computation, Programming",
+    "subjects_taught": [
+      "Design & Analysis of Algorithms",
+      "Theory of Computation",
+      "C++ Programming",
+      "Discrete Mathematics"
+    ],
+    "notable": "Scopus Author ID: 57211027423. Google Scholar citations: 3,464+. ORCID: 0000-0001-7620-8674.",
+    "joined": "December 2019"
+  },
+  {
+    "name": "Mr. Abhishek Patel",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech",
+    "email": "patel.abhishek@ggu.ac.in",
+    "phone": "7587238307",
+    "specialization": "Software Engineering, Web Technologies, Full Stack Development",
+    "subjects_taught": [
+      "Software Engineering",
+      "Web Technologies",
+      "Java Programming",
+      "Mobile App Development"
+    ],
+    "notable": "Actively involved in industry-linked project mentoring for students."
+  }
+]

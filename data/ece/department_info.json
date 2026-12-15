@@ -1,0 +1,24 @@
+{
+  "department_id": "ece",
+  "name": "Department of Electronics & Communication Engineering",
+  "aliases": [
+    "ECE",
+    "Electronics & Communication",
+    "Electronics and Comm Engg"
+  ],
+  "school": "School of Studies of Engineering and Technology",
+  "dean": "Prof. M.K. Verma",
+  "head_of_department": "Prof. Soma Das",
+  "established": "1998",
+  "description": "Specializes in VLSI design, Embedded Systems, Signal Processing, Microwave Engineering, and Wireless Networks.",
+  "website": "https://www.ggu.ac.in/department/electronics-and-communication-engineering",
+  "email": "ece@ggu.ac.in",
+  "phone": "07752-260455",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/electronics-and-communication-engineering",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

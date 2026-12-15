@@ -1,0 +1,20 @@
+[
+  {
+    "programme_id": "ee_btech",
+    "name": "B.Tech. Electrical Engineering",
+    "degree": "Undergraduate",
+    "duration": "4 years",
+    "intake": "60 seats",
+    "eligibility": "10+2 with PCM + JEE Main",
+    "admission_procedure": "JoSAA / CSAB Counselling"
+  },
+  {
+    "programme_id": "ee_phd",
+    "name": "Ph.D. in Electrical Engineering",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Tech in Electrical/Electronics with 55%",
+    "admission_procedure": "VRET / GATE"
+  }
+]

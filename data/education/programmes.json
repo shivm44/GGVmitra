@@ -1,0 +1,38 @@
+[
+  {
+    "programme_id": "edu_bed",
+    "name": "B.Ed. (Bachelor of Education)",
+    "degree": "Undergraduate",
+    "duration": "2 years",
+    "intake": "100 seats",
+    "eligibility": "Graduation/Postgraduation with 50% marks",
+    "admission_procedure": "CUET PG (Education)"
+  },
+  {
+    "programme_id": "edu_bed_spl",
+    "name": "B.Ed. Special Education (HI / LD)",
+    "degree": "Undergraduate",
+    "duration": "2 years",
+    "intake": "30 seats each",
+    "eligibility": "Graduation with 50% marks",
+    "admission_procedure": "CUET PG via SAMARTH"
+  },
+  {
+    "programme_id": "edu_med",
+    "name": "M.Ed. (Master of Education)",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "50 seats",
+    "eligibility": "B.Ed. with 50% marks",
+    "admission_procedure": "CUET PG"
+  },
+  {
+    "programme_id": "edu_phd",
+    "name": "Ph.D. in Education",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Ed. with 55% marks",
+    "admission_procedure": "VRET / NET"
+  }
+]

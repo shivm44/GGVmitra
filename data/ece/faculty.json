@@ -1,0 +1,12 @@
+[
+  {
+    "faculty_id": "ece_fac_hod",
+    "name": "Prof. Soma Das",
+    "designation": "Head of Department (HoD)",
+    "department": "Department of Electronics & Communication Engineering",
+    "email": "ece@ggu.ac.in",
+    "profile_url": "https://www.ggu.ac.in/department/electronics-and-communication-engineering",
+    "source_url": "https://www.ggu.ac.in/department/electronics-and-communication-engineering",
+    "verification_date": "2026-11-01"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "faculty_id": "electrical_eng_fac_hod",
+    "name": "Dr. Jasjit Singh",
+    "designation": "Head of Department (HoD)",
+    "department": "Department of Electrical Engineering",
+    "email": "electrical@ggu.ac.in",
+    "profile_url": "https://www.ggu.ac.in/department/electrical-engineering",
+    "source_url": "https://www.ggu.ac.in/department/electrical-engineering",
+    "verification_date": "2026-11-01"
+  }
+]

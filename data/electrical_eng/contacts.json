@@ -1,0 +1,13 @@
+[
+  {
+    "role": "Head of Department",
+    "name": "Dr. Jasjit Singh",
+    "email": "electrical@ggu.ac.in",
+    "phone": "07752-260454"
+  },
+  {
+    "role": "Dean of School",
+    "name": "Prof. M.K. Verma",
+    "school": "School of Studies of Engineering and Technology"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "summary": "The CSIT department has hosted national and international conferences, including SCICT-2011 with speakers from Taiwan, Korea, Hong Kong, and leading Indian IITs. Faculty maintain active collaborations with national and international institutions.",
+  "areas": [
+    "Machine Learning",
+    "Deep Learning",
+    "Soft Computing",
+    "Natural Language Processing",
+    "Image Processing",
+    "Network Security",
+    "IoT",
+    "Big Data",
+    "Computer Vision",
+    "Signal Processing"
+  ],
+  "recent_highlights": [
+    "Patent filed 2024: Feature Selection System for High-Dimensional Datasets (Prashant Vaishnav)",
+    "Deep Learning-based plant recognition using VGG16 and ResNet101 (Dr. Pushplata Pujari)",
+    "Oil spill classification using Random Forest and XGBoost",
+    "DST Government of India funded project on IoT-based Healthcare"
+  ]
+}

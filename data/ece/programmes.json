@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "ece_btech",
+    "name": "B.Tech. Electronics & Communication Engineering",
+    "degree": "Undergraduate",
+    "duration": "4 years",
+    "intake": "60 seats",
+    "eligibility": "10+2 with PCM + JEE Main",
+    "admission_procedure": "JoSAA / CSAB Counselling"
+  },
+  {
+    "programme_id": "ece_mtech",
+    "name": "M.Tech. in ECE (VLSI & Embedded)",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "18 seats",
+    "eligibility": "B.Tech in ECE/Electronics + GATE",
+    "admission_procedure": "CCMT / University Entrance"
+  },
+  {
+    "programme_id": "ece_phd",
+    "name": "Ph.D. in Electronics & Communication Engineering",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Tech in ECE with 55%",
+    "admission_procedure": "VRET / GATE"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "department_id": "education",
+  "name": "Department of Education",
+  "aliases": [
+    "Education",
+    "B.Ed",
+    "M.Ed",
+    "Special Education"
+  ],
+  "school": "School of Studies of Education",
+  "dean": "Prof. C.S. Vazalwar",
+  "head_of_department": "Prof. C.S. Vazalwar",
+  "established": "2007",
+  "description": "NCTE recognized teacher training institution offering B.Ed., B.Ed. Special Education (Hearing Impairment & Learning Disability), M.Ed., and Ph.D.",
+  "website": "https://www.ggu.ac.in/department/education",
+  "email": "education@ggu.ac.in",
+  "phone": "07752-260276",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/education",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

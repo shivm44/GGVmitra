@@ -1,0 +1,24 @@
+{
+  "department_id": "electrical_eng",
+  "name": "Department of Electrical Engineering",
+  "aliases": [
+    "Electrical Engineering",
+    "Electrical Engg",
+    "EE"
+  ],
+  "school": "School of Studies of Engineering and Technology",
+  "dean": "Prof. M.K. Verma",
+  "head_of_department": "Dr. Jasjit Singh",
+  "established": "2006",
+  "description": "Covers Power Systems, Control Engineering, Renewable Energy, Electric Vehicles, and Power Electronics.",
+  "website": "https://www.ggu.ac.in/department/electrical-engineering",
+  "email": "electrical@ggu.ac.in",
+  "phone": "07752-260454",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/electrical-engineering",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}
