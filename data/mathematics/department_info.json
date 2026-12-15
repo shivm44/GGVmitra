@@ -1,0 +1,24 @@
+{
+  "department_id": "mathematics",
+  "name": "Department of Mathematics",
+  "aliases": [
+    "Mathematics",
+    "Maths",
+    "Pure & Applied Mathematics"
+  ],
+  "school": "School of Studies of Mathematical and Computational Science",
+  "dean": "Prof. P.P. Murthy",
+  "head_of_department": "Prof. P.P. Murthy",
+  "established": "1989",
+  "description": "Offers high-standard education and advanced research in Pure and Applied Mathematics, Fixed Point Theory, Functional Analysis, and Cryptography.",
+  "website": "https://www.ggu.ac.in/department/mathematics",
+  "email": "ppmurthy@gmail.com",
+  "phone": "07752-260144",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/mathematics",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

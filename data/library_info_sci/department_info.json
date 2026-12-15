@@ -1,0 +1,25 @@
+{
+  "department_id": "library_info_sci",
+  "name": "Department of Library and Information Science",
+  "aliases": [
+    "Library Science",
+    "Library and Information Science",
+    "B.Lib",
+    "M.Lib"
+  ],
+  "school": "School of Studies of Arts",
+  "dean": "Prof. Brajesh Tiwari",
+  "head_of_department": "Prof. Brajesh Tiwari",
+  "established": "1985",
+  "description": "Focusses on digital library systems, institutional repositories, information retrieval, indexing, and knowledge organization.",
+  "website": "https://www.ggu.ac.in/department/library-science",
+  "email": "libscience@ggu.ac.in",
+  "phone": "07752-260125",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/library-science",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

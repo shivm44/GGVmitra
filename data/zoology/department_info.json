@@ -1,0 +1,23 @@
+{
+  "department_id": "zoology",
+  "name": "Department of Zoology",
+  "aliases": [
+    "Zoology",
+    "Animal Biology"
+  ],
+  "school": "School of Studies of Life Sciences",
+  "dean": "Prof. L.V.K.S. Bhaskar",
+  "head_of_department": "Prof. L.V.K.S. Bhaskar",
+  "established": "2009",
+  "description": "Engaged in research and academic teaching in Animal Physiology, Entomology, Endocrinology, Molecular Genetics, and Immunology.",
+  "website": "https://www.ggu.ac.in/department/zoology",
+  "email": "zoology@ggu.ac.in",
+  "phone": "07752-260163",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/zoology",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

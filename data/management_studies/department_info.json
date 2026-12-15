@@ -1,0 +1,25 @@
+{
+  "department_id": "management_studies",
+  "name": "Department of Management Studies",
+  "aliases": [
+    "Management",
+    "MBA",
+    "Management Studies",
+    "Business Administration"
+  ],
+  "school": "School of Studies of Commerce and Management",
+  "dean": "Prof. Ashok Kumar Mishra",
+  "head_of_department": "Prof. Harish Kumar",
+  "established": "1988",
+  "description": "Offers AICTE-approved MBA with specializations in Marketing, Finance, Human Resource Management, and Operations.",
+  "website": "https://www.ggu.ac.in/department/management-studies",
+  "email": "management@ggu.ac.in",
+  "phone": "07752-260025",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/management-studies",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

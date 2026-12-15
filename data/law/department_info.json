@@ -1,0 +1,26 @@
+{
+  "department_id": "law",
+  "name": "Department of Law",
+  "aliases": [
+    "Law",
+    "BA LLB",
+    "B.Com LLB",
+    "LLM",
+    "Faculty of Law"
+  ],
+  "school": "School of Studies of Law",
+  "dean": "Prof. Arun Kumar Singh",
+  "head_of_department": "Prof. Arun Kumar Singh",
+  "established": "2012",
+  "description": "Bar Council of India (BCI) approved department offering 5-year Integrated B.A. LL.B., B.Com. LL.B., LL.M., and Ph.D. in Law with an active Moot Court and Legal Aid Clinic.",
+  "website": "https://www.ggu.ac.in/department/law",
+  "email": "law@ggu.ac.in",
+  "phone": "07752-260171",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/law",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

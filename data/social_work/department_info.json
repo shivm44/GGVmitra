@@ -1,0 +1,24 @@
+{
+  "department_id": "social_work",
+  "name": "Department of Social Work",
+  "aliases": [
+    "Social Work",
+    "BSW",
+    "MSW"
+  ],
+  "school": "School of Studies of Social Sciences",
+  "dean": "Prof. Pravin Kumar Mishra",
+  "head_of_department": "Dr. Sangya Maurya",
+  "established": "2007",
+  "description": "Prepares professional social workers through community fieldwork, clinical social work, tribal development, and social welfare policy.",
+  "website": "https://www.ggu.ac.in/department/social-work",
+  "email": "socialwork@ggu.ac.in",
+  "phone": "07752-260134",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/social-work",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

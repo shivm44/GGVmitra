@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "mech_btech",
+    "name": "B.Tech. Mechanical Engineering",
+    "degree": "Undergraduate",
+    "duration": "4 years",
+    "intake": "60 seats",
+    "eligibility": "10+2 with PCM + JEE Main",
+    "admission_procedure": "JoSAA / CSAB Counselling"
+  },
+  {
+    "programme_id": "mech_mtech",
+    "name": "M.Tech. Machine Design",
+    "degree": "Postgraduate",
+    "duration": "2 years",
+    "intake": "18 seats",
+    "eligibility": "B.Tech in Mechanical with GATE",
+    "admission_procedure": "CCMT / University Entrance"
+  },
+  {
+    "programme_id": "mech_phd",
+    "name": "Ph.D. in Mechanical Engineering",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Tech in Mechanical with 55%",
+    "admission_procedure": "VRET / GATE"
+  }
+]

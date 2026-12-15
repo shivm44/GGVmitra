@@ -1,0 +1,29 @@
+[
+  {
+    "programme_id": "lib_blib",
+    "name": "B.Lib.I.Sc. (Bachelor of Library and Information Science)",
+    "degree": "Undergraduate",
+    "duration": "1 year (2 semesters)",
+    "intake": "60 seats",
+    "eligibility": "Graduation in any stream with min 50%",
+    "admission_procedure": "CUET PG via SAMARTH"
+  },
+  {
+    "programme_id": "lib_mlib",
+    "name": "M.Lib.I.Sc. (Master of Library and Information Science)",
+    "degree": "Postgraduate",
+    "duration": "1 year (2 semesters)",
+    "intake": "40 seats",
+    "eligibility": "B.Lib.I.Sc. with min 50%",
+    "admission_procedure": "CUET PG"
+  },
+  {
+    "programme_id": "lib_phd",
+    "name": "Ph.D. in Library and Information Science",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "As per vacancy",
+    "eligibility": "M.Lib.I.Sc. with 55%",
+    "admission_procedure": "VRET / NET"
+  }
+]

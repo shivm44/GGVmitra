@@ -1,0 +1,767 @@
+[
+  {
+    "department_id": "csit",
+    "name": "Department of Computer Science & Information Technology",
+    "aliases": [
+      "CSIT",
+      "Computer Science",
+      "Information Technology",
+      "CS & IT"
+    ],
+    "directory_path": "data/schools/mathematical_and_computational_science/csit",
+    "school": "School of Studies of Mathematical and Computational Science",
+    "website": "https://www.ggu.ac.in/department/csit",
+    "status": "verified_full",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": true,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "mathematics",
+    "name": "Department of Mathematics",
+    "aliases": [
+      "Mathematics",
+      "Maths",
+      "Pure & Applied Mathematics"
+    ],
+    "directory_path": "data/schools/mathematical_and_computational_science/mathematics",
+    "school": "School of Studies of Mathematical and Computational Science",
+    "website": "https://www.ggu.ac.in/department/mathematics",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "chemistry",
+    "name": "Department of Chemistry",
+    "aliases": [
+      "Chemistry",
+      "Chem"
+    ],
+    "directory_path": "data/schools/physical_sciences/chemistry",
+    "school": "School of Studies of Physical Sciences",
+    "website": "https://www.ggu.ac.in/department/chemistry",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "physics",
+    "name": "Department of Pure and Applied Physics",
+    "aliases": [
+      "Physics",
+      "Pure & Applied Physics",
+      "Applied Physics"
+    ],
+    "directory_path": "data/schools/physical_sciences/physics",
+    "school": "School of Studies of Physical Sciences",
+    "website": "https://www.ggu.ac.in/department/physics",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "chemical_eng",
+    "name": "Department of Chemical Engineering",
+    "aliases": [
+      "Chemical Engineering",
+      "Chem Engg",
+      "Chemical"
+    ],
+    "directory_path": "data/schools/engineering_and_technology/chemical_eng",
+    "school": "School of Studies of Engineering and Technology",
+    "website": "https://www.ggu.ac.in/department/chemical-engineering",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "civil_eng",
+    "name": "Department of Civil Engineering",
+    "aliases": [
+      "Civil Engineering",
+      "Civil Engg",
+      "Civil"
+    ],
+    "directory_path": "data/schools/engineering_and_technology/civil_eng",
+    "school": "School of Studies of Engineering and Technology",
+    "website": "https://www.ggu.ac.in/department/civil-engineering",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "cse",
+    "name": "Department of Computer Science & Engineering",
+    "aliases": [
+      "CSE",
+      "Computer Science & Engineering",
+      "B.Tech CSE"
+    ],
+    "directory_path": "data/schools/engineering_and_technology/cse",
+    "school": "School of Studies of Engineering and Technology",
+    "website": "https://www.ggu.ac.in/department/computer-science-and-engineering",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "electrical_eng",
+    "name": "Department of Electrical Engineering",
+    "aliases": [
+      "Electrical Engineering",
+      "Electrical Engg",
+      "EE"
+    ],
+    "directory_path": "data/schools/engineering_and_technology/electrical_eng",
+    "school": "School of Studies of Engineering and Technology",
+    "website": "https://www.ggu.ac.in/department/electrical-engineering",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "ece",
+    "name": "Department of Electronics & Communication Engineering",
+    "aliases": [
+      "ECE",
+      "Electronics & Communication",
+      "Electronics and Comm Engg"
+    ],
+    "directory_path": "data/schools/engineering_and_technology/ece",
+    "school": "School of Studies of Engineering and Technology",
+    "website": "https://www.ggu.ac.in/department/electronics-and-communication-engineering",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "ipe",
+    "name": "Department of Industrial & Production Engineering",
+    "aliases": [
+      "IPE",
+      "Industrial and Production Engineering",
+      "Production Engg"
+    ],
+    "directory_path": "data/schools/engineering_and_technology/ipe",
+    "school": "School of Studies of Engineering and Technology",
+    "website": "https://www.ggu.ac.in/department/industrial-and-production-engineering",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "it_eng",
+    "name": "Department of Information Technology",
+    "aliases": [
+      "IT",
+      "B.Tech IT",
+      "Information Technology Engineering"
+    ],
+    "directory_path": "data/schools/engineering_and_technology/it_eng",
+    "school": "School of Studies of Engineering and Technology",
+    "website": "https://www.ggu.ac.in/department/information-technology",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "mechanical_eng",
+    "name": "Department of Mechanical Engineering",
+    "aliases": [
+      "Mechanical Engineering",
+      "Mechanical Engg",
+      "Mech"
+    ],
+    "directory_path": "data/schools/engineering_and_technology/mechanical_eng",
+    "school": "School of Studies of Engineering and Technology",
+    "website": "https://www.ggu.ac.in/department/mechanical-engineering",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "forestry",
+    "name": "Department of Forestry, Wildlife & Environmental Sciences",
+    "aliases": [
+      "Forestry",
+      "Wildlife",
+      "Environmental Sciences",
+      "Forestry Department"
+    ],
+    "directory_path": "data/schools/natural_resources/forestry",
+    "school": "School of Studies of Natural Resources",
+    "website": "https://www.ggu.ac.in/department/forestry",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "pharmacy",
+    "name": "Department of Pharmacy",
+    "aliases": [
+      "Pharmacy",
+      "Institute of Pharmaceutical Sciences",
+      "B.Pharm",
+      "M.Pharm"
+    ],
+    "directory_path": "data/schools/natural_resources/pharmacy",
+    "school": "School of Studies of Natural Resources",
+    "website": "https://www.ggu.ac.in/department/pharmacy",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "commerce",
+    "name": "Department of Commerce",
+    "aliases": [
+      "Commerce",
+      "B.Com",
+      "M.Com"
+    ],
+    "directory_path": "data/schools/commerce_and_management/commerce",
+    "school": "School of Studies of Commerce and Management",
+    "website": "https://www.ggu.ac.in/department/commerce",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "management_studies",
+    "name": "Department of Management Studies",
+    "aliases": [
+      "Management",
+      "MBA",
+      "Management Studies",
+      "Business Administration"
+    ],
+    "directory_path": "data/schools/commerce_and_management/management_studies",
+    "school": "School of Studies of Commerce and Management",
+    "website": "https://www.ggu.ac.in/department/management-studies",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "law",
+    "name": "Department of Law",
+    "aliases": [
+      "Law",
+      "BA LLB",
+      "B.Com LLB",
+      "LLM",
+      "Faculty of Law"
+    ],
+    "directory_path": "data/schools/law/law",
+    "school": "School of Studies of Law",
+    "website": "https://www.ggu.ac.in/department/law",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "education",
+    "name": "Department of Education",
+    "aliases": [
+      "Education",
+      "B.Ed",
+      "M.Ed",
+      "Special Education"
+    ],
+    "directory_path": "data/schools/education/education",
+    "school": "School of Studies of Education",
+    "website": "https://www.ggu.ac.in/department/education",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "physical_education",
+    "name": "Department of Physical Education",
+    "aliases": [
+      "Physical Education",
+      "B.P.Ed",
+      "M.P.Ed",
+      "Sports"
+    ],
+    "directory_path": "data/schools/education/physical_education",
+    "school": "School of Studies of Education",
+    "website": "https://www.ggu.ac.in/department/physical-education",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "english_fl",
+    "name": "Department of English and Foreign Languages",
+    "aliases": [
+      "English",
+      "EFL",
+      "Foreign Languages",
+      "Department of English"
+    ],
+    "directory_path": "data/schools/arts/english_fl",
+    "school": "School of Studies of Arts",
+    "website": "https://www.ggu.ac.in/department/english",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "hindi",
+    "name": "Department of Hindi",
+    "aliases": [
+      "Hindi",
+      "Department of Hindi"
+    ],
+    "directory_path": "data/schools/arts/hindi",
+    "school": "School of Studies of Arts",
+    "website": "https://www.ggu.ac.in/department/hindi",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "journalism_mass_comm",
+    "name": "Department of Journalism and Mass Communication",
+    "aliases": [
+      "Journalism",
+      "Mass Communication",
+      "JMC",
+      "Media"
+    ],
+    "directory_path": "data/schools/arts/journalism_mass_comm",
+    "school": "School of Studies of Arts",
+    "website": "https://www.ggu.ac.in/department/journalism",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "library_info_sci",
+    "name": "Department of Library and Information Science",
+    "aliases": [
+      "Library Science",
+      "Library and Information Science",
+      "B.Lib",
+      "M.Lib"
+    ],
+    "directory_path": "data/schools/arts/library_info_sci",
+    "school": "School of Studies of Arts",
+    "website": "https://www.ggu.ac.in/department/library-science",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "economics",
+    "name": "Department of Economics",
+    "aliases": [
+      "Economics",
+      "B.A. Economics",
+      "M.A. Economics"
+    ],
+    "directory_path": "data/schools/social_sciences/economics",
+    "school": "School of Studies of Social Sciences",
+    "website": "https://www.ggu.ac.in/department/economics",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "history",
+    "name": "Department of History",
+    "aliases": [
+      "History",
+      "Ancient History",
+      "Modern History"
+    ],
+    "directory_path": "data/schools/social_sciences/history",
+    "school": "School of Studies of Social Sciences",
+    "website": "https://www.ggu.ac.in/department/history",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "political_science",
+    "name": "Department of Political Science and Public Administration",
+    "aliases": [
+      "Political Science",
+      "Pol Science",
+      "Public Administration"
+    ],
+    "directory_path": "data/schools/social_sciences/political_science",
+    "school": "School of Studies of Social Sciences",
+    "website": "https://www.ggu.ac.in/department/political-science",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "social_work",
+    "name": "Department of Social Work",
+    "aliases": [
+      "Social Work",
+      "BSW",
+      "MSW"
+    ],
+    "directory_path": "data/schools/social_sciences/social_work",
+    "school": "School of Studies of Social Sciences",
+    "website": "https://www.ggu.ac.in/department/social-work",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "anthropology",
+    "name": "Department of Anthropology & Tribal Development",
+    "aliases": [
+      "Anthropology",
+      "Tribal Development",
+      "Anthropology & Tribal Dev"
+    ],
+    "directory_path": "data/schools/life_sciences/anthropology",
+    "school": "School of Studies of Life Sciences",
+    "website": "https://www.ggu.ac.in/department/anthropology",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "botany",
+    "name": "Department of Botany",
+    "aliases": [
+      "Botany",
+      "Plant Biology"
+    ],
+    "directory_path": "data/schools/life_sciences/botany",
+    "school": "School of Studies of Life Sciences",
+    "website": "https://www.ggu.ac.in/department/botany",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "zoology",
+    "name": "Department of Zoology",
+    "aliases": [
+      "Zoology",
+      "Animal Biology"
+    ],
+    "directory_path": "data/schools/life_sciences/zoology",
+    "school": "School of Studies of Life Sciences",
+    "website": "https://www.ggu.ac.in/department/zoology",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "biotechnology",
+    "name": "Department of Biotechnology",
+    "aliases": [
+      "Biotechnology",
+      "Biotech"
+    ],
+    "directory_path": "data/schools/interdisciplinary_education_and_research/biotechnology",
+    "school": "School of Studies of Interdisciplinary Education and Research",
+    "website": "https://www.ggu.ac.in/department/biotechnology",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "forensic_science",
+    "name": "Department of Forensic Science",
+    "aliases": [
+      "Forensic Science",
+      "Forensics",
+      "Criminology"
+    ],
+    "directory_path": "data/schools/interdisciplinary_education_and_research/forensic_science",
+    "school": "School of Studies of Interdisciplinary Education and Research",
+    "website": "https://www.ggu.ac.in/department/forensic-science",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  },
+  {
+    "department_id": "rural_technology",
+    "name": "Department of Rural Technology and Social Development",
+    "aliases": [
+      "Rural Technology",
+      "Rural Tech",
+      "Social Development"
+    ],
+    "directory_path": "data/schools/interdisciplinary_education_and_research/rural_technology",
+    "school": "School of Studies of Interdisciplinary Education and Research",
+    "website": "https://www.ggu.ac.in/department/rural-technology",
+    "status": "verified_core",
+    "last_verification_date": "2026-11-01",
+    "data_availability": {
+      "info": true,
+      "programmes": true,
+      "faculty": true,
+      "courses": false,
+      "facilities": true,
+      "research": true,
+      "contacts": true
+    }
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "department_id": "mechanical_eng",
+  "name": "Department of Mechanical Engineering",
+  "aliases": [
+    "Mechanical Engineering",
+    "Mechanical Engg",
+    "Mech"
+  ],
+  "school": "School of Studies of Engineering and Technology",
+  "dean": "Prof. M.K. Verma",
+  "head_of_department": "Prof. T.V. Arjunan",
+  "established": "2006",
+  "description": "Focuses on Thermal Systems, Robotics, Finite Element Analysis, Solar Energy, and Automotive Engineering.",
+  "website": "https://www.ggu.ac.in/department/mechanical-engineering",
+  "email": "mechanical@ggu.ac.in",
+  "phone": "07752-260458",
+  "location": "Koni Campus, Guru Ghasidas Vishwavidyalaya, Bilaspur (C.G.)",
+  "source_urls": [
+    "https://www.ggu.ac.in/department/mechanical-engineering",
+    "https://www.ggu.ac.in",
+    "https://ggvcuet.samarth.edu.in"
+  ],
+  "last_verification_date": "2026-11-01"
+}

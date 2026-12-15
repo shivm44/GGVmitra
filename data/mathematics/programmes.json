@@ -1,0 +1,31 @@
+[
+  {
+    "programme_id": "math_bsc",
+    "name": "B.Sc. (Hons) Mathematics",
+    "degree": "Undergraduate",
+    "duration": "3 years / 4 years (NEP)",
+    "intake": "75 seats",
+    "eligibility": "10+2 with Mathematics and minimum 50% marks (45% for reserved categories).",
+    "admission_procedure": "CUET UG (Mathematics domain) via SAMARTH portal.",
+    "fee_per_semester": "Approx. ₹4,500 per semester"
+  },
+  {
+    "programme_id": "math_msc",
+    "name": "M.Sc. Mathematics",
+    "degree": "Postgraduate",
+    "duration": "2 years (4 semesters)",
+    "intake": "60 seats",
+    "eligibility": "B.Sc. with Mathematics as a subject with min 50% marks.",
+    "admission_procedure": "CUET PG (Mathematics) via SAMARTH portal.",
+    "fee_per_semester": "Approx. ₹6,000 per semester"
+  },
+  {
+    "programme_id": "math_phd",
+    "name": "Ph.D. in Mathematics",
+    "degree": "Doctoral",
+    "duration": "3-6 years",
+    "intake": "Based on faculty vacancies",
+    "eligibility": "Master's degree in Mathematics with min 55% marks.",
+    "admission_procedure": "VRET / VRET-Exempted (NET/GATE/NBHM)."
+  }
+]

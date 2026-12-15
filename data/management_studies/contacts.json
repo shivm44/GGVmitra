@@ -1,0 +1,13 @@
+[
+  {
+    "role": "Head of Department",
+    "name": "Prof. Harish Kumar",
+    "email": "management@ggu.ac.in",
+    "phone": "07752-260025"
+  },
+  {
+    "role": "Dean of School",
+    "name": "Prof. Ashok Kumar Mishra",
+    "school": "School of Studies of Commerce and Management"
+  }
+]
